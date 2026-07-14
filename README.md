@@ -1,2 +1,2 @@
-# skala_git_pratice
-SKALA git practice repostitory
+# skala_git_example
+SKALA git example repostitory
